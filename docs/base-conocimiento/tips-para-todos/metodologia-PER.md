@@ -1,4 +1,4 @@
-﻿# ✏️ Metodología PER — Planear · Ejecutar · Revisar
+# ✏️ Metodología PER — Planear · Ejecutar · Revisar
 
 ## Introducción
 
@@ -51,6 +51,12 @@ flowchart LR
     R --- rev
 ```
 
+
+## Referencias
+
+Asociación de Scouts de México. (2024). *Guía de Scouter de Clan de Rovers*. ASMAC. https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw
+
+Asociación de Scouts de México. (2024). *Las Rutas Rover 2024*. ASMAC. https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi
 
 ##### Autora
 

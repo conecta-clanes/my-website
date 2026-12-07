@@ -1,0 +1,12 @@
+{
+  "env": {
+    "WATERMARKS_HOOK_MODE": "clean"
+  },
+  "permissions": {
+    "allow": [
+      "Read(//usr/**)",
+      "Bash(command -v py)",
+      "Skill(update-config)"
+    ]
+  }
+}

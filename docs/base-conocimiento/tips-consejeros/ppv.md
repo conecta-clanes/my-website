@@ -1,4 +1,4 @@
-﻿# 👷 ¿Qué es el PPV o Proyecto Personal de Vida?
+# 👷 ¿Qué es el PPV o Proyecto Personal de Vida?
 
 ## Introducción
 
@@ -8,10 +8,11 @@ Esta propuesta no sustituye la documentación oficial, no nos hacemos responsabl
 
 - [Claude Code](https://claude.com/product/claude-code) 
 
-## Fuentes consultadas
+## Referencias
 
-- [Las Rutas del Rover — ASMAC 2024](https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi?dir=/&editing=false&openfile=true)
-- [Guía de Scouter de Clan de Rovers — ASMAC 2024](https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw?dir=/&editing=false&openfile=true)
+Asociación de Scouts de México. (2024). *Guía de Scouter de Clan de Rovers*. ASMAC. https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw
+
+Asociación de Scouts de México. (2024). *Las Rutas Rover 2024*. ASMAC. https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi
 
 ## De acuerdo don DeepSeek(v1.3.1 consultado el 25 de agosto de 2025) un PPV es
 

@@ -130,6 +130,10 @@ por lo que se requiren incentivos a corto plazo como los que proporcionan los vi
 - En X(Twitter) no se puede saber exactamente la edad
 
 
+## Referencias
+
+X Corp. (2024). *X Developer Platform API*. X Corp. https://developer.x.com/
+
 #### Autora
 
 - Yolanda Castillo

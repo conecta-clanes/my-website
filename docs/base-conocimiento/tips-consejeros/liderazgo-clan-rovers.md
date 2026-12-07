@@ -91,10 +91,11 @@ flowchart TB
 | **Adultos** | Consejeros Rover (CR) | Designados · mín. 25 años | Período del cargo |
 
 
-## Fuentes consultadas
+## Referencias
 
-- [Las Rutas del Rover — ASMAC 2024](https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi?dir=/&editing=false&openfile=true)
-- [Guía de Scouter de Clan de Rovers — ASMAC 2024](https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw?dir=/&editing=false&openfile=true)
+Asociación de Scouts de México. (2024). *Guía de Scouter de Clan de Rovers*. ASMAC. https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw
+
+Asociación de Scouts de México. (2024). *Las Rutas Rover 2024*. ASMAC. https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi
 
 ---
 #### Autora

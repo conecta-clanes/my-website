@@ -1,4 +1,4 @@
-﻿# ✏️ Metodología PER — Clan de Rovers
+# ✏️ Metodología PER — Clan de Rovers
 
 ## Introducción
 
@@ -11,11 +11,13 @@ La metodología PER en el mundo también se le conoce com o PDCA(Plan, Do, Check
 
 - [Claude Code](https://claude.com/product/claude-code) 
 
-## Fuentes consultadas
+## Referencias
 
-- [Las Rutas del Rover — ASMAC 2024](https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi?dir=/&editing=false&openfile=true)
-- [Guía de Scouter de Clan de Rovers — ASMAC 2024](https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw?dir=/&editing=false&openfile=true)
-- [Política Nacional del Programa de Jóvenes 2025 — ASMAC](https://scouts.org.mx)
+Asociación de Scouts de México. (2024). *Guía de Scouter de Clan de Rovers*. ASMAC. https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw
+
+Asociación de Scouts de México. (2024). *Las Rutas Rover 2024*. ASMAC. https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi
+
+Asociación de Scouts de México. (2025). *Política Nacional del Programa de Jóvenes*. ASMAC. https://drive.scouts.org.mx/s/bP5l1n6m79kjKRI
 
 ### Ciclo Personal de Programa | Jóvenes 18 a 21 años
 

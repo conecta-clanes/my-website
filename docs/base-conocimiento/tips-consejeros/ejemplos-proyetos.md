@@ -23,14 +23,19 @@ Las plantillas oficiales se encuentran en el site [RECME](https://recme.scouts.o
 
 [Sobre Mensajeros de la Paz](https://y-castillo.com/ciclo-programa/mop-quest.html)
 
-##### Fuentes
+## Referencias
 
-- [Guía Nacional para la Obtención de la Insignia Mensajeros de la Paz — ASMAC](https://drive.scouts.org.mx/s/4fYRL8ke4cPNbmY)
-- [Las Rutas del Rover — ASMAC 2024](https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi?dir=/&editing=false&openfile=true)
-- [Guía de Scouter de Clan de Rovers — ASMAC 2024](https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw?dir=/&editing=false&openfile=true)
-- [sdgs.scout.org/youth](https://sdgs.scout.org/youth)
-- [scout.org/messengers-of-peace](https://www.scout.org/messengers-of-peace)
-- [Proyectos y actividades educativas para jovenes de 15 a 21 años](https://www.scribd.com/doc/2366505/Proyectos-y-actividades-educativas-para-jovenes-de-15-a-21-anos)
+Asociación de Scouts de México. (s. f.). *Guía Nacional para la Obtención de la Insignia Mensajeros de la Paz*. ASMAC. https://drive.scouts.org.mx/s/4fYRL8ke4cPNbmY
+
+Asociación de Scouts de México. (2024). *Guía de Scouter de Clan de Rovers*. ASMAC. https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw
+
+Asociación de Scouts de México. (2024). *Las Rutas Rover 2024*. ASMAC. https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi
+
+Organización Mundial del Movimiento Scout. (s. f.). *Mensajeros de la Paz* [Guía del programa]. OMMS. https://www.scout.org/messengers-of-peace
+
+Organización Mundial del Movimiento Scout. (s. f.). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. OMMS. https://www.scribd.com/doc/2366505/Proyectos-y-actividades-educativas-para-jovenes-de-15-a-21-anos
+
+Organización Mundial del Movimiento Scout. (s. f.). *Scouts y los ODS*. OMMS. https://sdgs.scout.org/youth
 
 
 ##### Autora

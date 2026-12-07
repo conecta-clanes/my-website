@@ -1,4 +1,4 @@
-﻿# 👷 Juego espacial
+# 👷 Juego espacial
 
 ## Introducción
 

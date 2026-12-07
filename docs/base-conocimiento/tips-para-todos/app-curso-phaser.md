@@ -1,4 +1,4 @@
-﻿# 👷 Demo Curso de Inducción
+# 👷 Demo Curso de Inducción
 
 ## Introducción
 

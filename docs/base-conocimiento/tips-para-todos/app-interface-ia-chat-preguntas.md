@@ -1,4 +1,4 @@
-﻿# 👷 Interface para hacer preguntas sobre el nuevo programa
+# 👷 Interface para hacer preguntas sobre el nuevo programa
 
 ## Introducción
 

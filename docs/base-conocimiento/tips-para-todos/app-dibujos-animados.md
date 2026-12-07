@@ -1,4 +1,4 @@
-﻿# 👷 Juego interactivo "Dibujos animados"
+# 👷 Juego interactivo "Dibujos animados"
 
 
 ## Introducción

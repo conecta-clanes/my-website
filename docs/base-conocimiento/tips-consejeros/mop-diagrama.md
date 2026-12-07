@@ -1,4 +1,4 @@
-﻿# 👷 Diagrama: Ruta para la Insignia Mensajeros de la Paz
+# 👷 Diagrama: Ruta para la Insignia Mensajeros de la Paz
 
 ## Introducción
 
@@ -8,11 +8,11 @@ Esta propuesta no sustituye la documentación oficial, no nos hacemos responsabl
 
 - [Claude Code](https://claude.com/product/claude-code) 
 
-## Fuentes consultadas
+## Referencias
 
-- [Guía Insignia Mensajeros de la Paz — WOSM](https://www.scout.org/youth)
-- [scout.org/messengers-of-peace](https://www.scout.org/messengers-of-peace)
-- [Proyectos y actividades educativas para jóvenes de 15 a 21 años](https://www.scribd.com/doc/2366505/Proyectos-y-actividades-educativas-para-jovenes-de-15-a-21-anos)
+Organización Mundial del Movimiento Scout. (s. f.). *Mensajeros de la Paz* [Guía del programa]. OMMS. https://www.scout.org/messengers-of-peace
+
+Organización Mundial del Movimiento Scout. (s. f.). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. OMMS. https://www.scribd.com/doc/2366505/Proyectos-y-actividades-educativas-para-jovenes-de-15-a-21-anos
 
 ## Diagrama Mensajeros de la Paz
 
@@ -112,11 +112,11 @@ flowchart TD
 
 ---
 
-## Fuentes consultadas
+## Referencias
 
-- [Guía Insignia Mensajeros de la Paz — WOSM](https://www.scout.org/youth)
-- [scout.org/messengers-of-peace](https://www.scout.org/messengers-of-peace)
-- [Proyectos y actividades educativas para jóvenes de 15 a 21 años](https://www.scribd.com/doc/2366505/Proyectos-y-actividades-educativas-para-jovenes-de-15-a-21-anos)
+Organización Mundial del Movimiento Scout. (s. f.). *Mensajeros de la Paz* [Guía del programa]. OMMS. https://www.scout.org/messengers-of-peace
+
+Organización Mundial del Movimiento Scout. (s. f.). *Proyectos y actividades educativas para jóvenes de 15 a 21 años*. OMMS. https://www.scribd.com/doc/2366505/Proyectos-y-actividades-educativas-para-jovenes-de-15-a-21-anos
 
 ### Plantilla interactiva
 

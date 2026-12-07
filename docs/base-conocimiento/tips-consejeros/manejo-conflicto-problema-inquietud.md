@@ -1,4 +1,4 @@
-﻿# 💡 Manejo de conflictos, problema o inquietud que no es de vida o muerte
+# 💡 Manejo de conflictos, problema o inquietud que no es de vida o muerte
 
 ## Introducción
 
@@ -6,11 +6,13 @@ Esta propuesta no sustituye la documentación oficial, no nos hacemos responsabl
 
 Ésta es un propuesta sobre de como manejar algún conflicto, problema o inquitud de un Rover
 
-## Fuentes consultadas
+## Referencias
 
-- [Las Rutas del Rover — ASMAC 2024](https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi?dir=/&editing=false&openfile=true)
-- [Guía de Scouter de Clan de Rovers — ASMAC 2024](https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw?dir=/&editing=false&openfile=true)
-- Reglamento Scout ASMAC 2023
+Asociación de Scouts de México. (2023). *Reglamento Scout ASMAC*. ASMAC. https://drive.scouts.org.mx/s/c03KBj14wbujN7V
+
+Asociación de Scouts de México. (2024). *Guía de Scouter de Clan de Rovers*. ASMAC. https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw
+
+Asociación de Scouts de México. (2024). *Las Rutas Rover 2024*. ASMAC. https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi
 
 ---
 

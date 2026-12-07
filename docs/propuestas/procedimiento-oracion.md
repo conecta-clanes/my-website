@@ -28,6 +28,12 @@ El documento tiene el fin de orientar un poco más a los consejeros, para evitar
 
 - Se pide que las tradiciones de grupo al decir la oración se queden en el grupo y no se llevan a los eventos provinciales o nacionales
 
+## Referencias
+
+Asociación de Scouts de México. (2023). *Reglamento Scout ASMAC*. ASMAC. https://drive.scouts.org.mx/s/c03KBj14wbujN7V
+
+Asociación de Scouts de México. (2026). *Manual del Uniforme*. ASMAC. https://drive.scouts.org.mx/s/qWioxWMRs4p3zFt
+
 ## Autora
 
 - Yolanda Castillo

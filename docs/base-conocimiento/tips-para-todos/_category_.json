@@ -1,8 +1,8 @@
 {
-  "label": " Tips para Todos",
-  "position": 1,
+  "label": "Tips para Todos",
+  "position": 2,
   "link": {
     "type": "generated-index",
-    "description": "Tips para Todos"
+    "description": "Recursos generales del Movimiento Scout: diagramas de secciones, metodología PER, ordenamientos, PPF y AyCM para adultos"
   }
 }

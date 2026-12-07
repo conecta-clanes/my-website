@@ -45,12 +45,15 @@ mindmap
 
 ---
 
-## Fuentes consultadas
+## Referencias
 
-- Política Nacional de Vinculación de la ASMAC, 2020 — Dirección Nacional de PF y RP
-- Política Nacional de Procuración de Fondos, 2020 — Dirección Nacional de PF y RP
-- Manual de Procuración de Fondos, 2020 — Dirección Nacional de PF y RP
-- Manual de Relaciones Públicas y Protocolo, 2021 — Dirección Nacional de PF y RP
+Asociación de Scouts de México. (2020). *Manual de Procuración de Fondos*. ASMAC. https://drive.scouts.org.mx/s/dq8L5qKaoYjoILu
+
+Asociación de Scouts de México. (2020). *Política Nacional de Procuración de Fondos*. ASMAC. https://drive.scouts.org.mx/s/mNQOi1ClTzL3kDn
+
+Asociación de Scouts de México. (2020). *Política Nacional de Vinculación Institucional*. ASMAC. https://drive.scouts.org.mx/s/CJ2sFtW4twYCoDD
+
+Asociación de Scouts de México. (2021). *Manual de Relaciones Públicas y Protocolo*. ASMAC. https://drive.scouts.org.mx/s/pM0kcc2zWWJMM8B
 
 ---
 

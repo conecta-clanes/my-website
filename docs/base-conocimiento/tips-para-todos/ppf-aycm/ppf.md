@@ -159,6 +159,14 @@ Revisa el [ejemplo completo de PPF llenado](./ppf-ejemplo.md) para ver cómo se 
 
 - [Claude Code](https://claude.com/product/claude-code)
 
+## Referencias
+
+Asociación de Scouts de México. (2019). *Manual para la Implementación de los Módulos del CIM*. ASMAC. https://drive.scouts.org.mx/s/LAstQ2H2QwFZnJz
+
+Asociación de Scouts de México. (2023). *Reglamento Scout ASMAC*. ASMAC. https://drive.scouts.org.mx/s/c03KBj14wbujN7V
+
+Asociación de Scouts de México. (2024). *Política Nacional de Adultos en el Movimiento Scout (AMS)*. ASMAC. https://drive.scouts.org.mx/s/6eTX5ePamQwRRAb
+
 ##### Autora
 
 - Yolanda Castillo

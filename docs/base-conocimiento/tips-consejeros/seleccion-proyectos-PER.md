@@ -1,14 +1,16 @@
-﻿# ✏️ Proceso de Selección de Proyectos y Actividades — Ciclo PER
+# ✏️ Proceso de Selección de Proyectos y Actividades — Ciclo PER
 
 ## Introducción
 
 Esta propuesta no sustituye la documentación oficial, no nos hacemos responsables del mal uso.
 
-## Fuentes consultadas
+## Referencias
 
-- [Las Rutas del Rover — ASMAC 2024](https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi?dir=/&editing=false&openfile=true)
-- [Guía de Scouter de Clan de Rovers — ASMAC 2024](https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw?dir=/&editing=false&openfile=true)
-- [Política Nacional del Programa de Jóvenes 2025 — ASMAC](https://scouts.org.mx)
+Asociación de Scouts de México. (2024). *Guía de Scouter de Clan de Rovers*. ASMAC. https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw
+
+Asociación de Scouts de México. (2024). *Las Rutas Rover 2024*. ASMAC. https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi
+
+Asociación de Scouts de México. (2025). *Política Nacional del Programa de Jóvenes*. ASMAC. https://drive.scouts.org.mx/s/bP5l1n6m79kjKRI
 
 ---
 

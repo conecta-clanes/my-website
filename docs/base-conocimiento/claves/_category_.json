@@ -1,8 +1,8 @@
 {
-  "label": " Claves",
-  "position": 1,
+  "label": "Claves",
+  "position": 3,
   "link": {
     "type": "generated-index",
-    "description": "Claves"
+    "description": "Sistemas de comunicación scout: alfabeto fonético y código Morse"
   }
 }

@@ -42,6 +42,12 @@ Se presentaron únicamente 4  proyectos de 350 personas asistenten en uno de los
     - Presentación final con métricas de impacto (aunque sean simples).
 
 
+## Referencias
+
+Asociación de Scouts de México. (2025). *Política Nacional del Programa de Jóvenes*. ASMAC. https://drive.scouts.org.mx/s/bP5l1n6m79kjKRI
+
+Organización Mundial de la Salud. (s. f.). *Objetivos de desarrollo sostenible y salud*. OMS. https://www.who.int/es/health-topics/sustainable-development-goals
+
 ##### Redactora
 
 - Yolanda Castillo

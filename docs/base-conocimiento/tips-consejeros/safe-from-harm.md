@@ -288,11 +288,13 @@ flowchart TD
 
 ---
 
-## Fuentes consultadas
+## Referencias
 
-- SfH1: Safe from Harm Essential Learnings — WOSM e-learning course
-- SfH2: Safe from Harm Course for WOSM Volunteers and Staff — WOSM e-learning course
-- Manual de Cargos, Perfiles y Funciones por Competencias — ASMAC
+Asociación de Scouts de México. (2024). *Política Nacional Safe from Harm*. ASMAC. https://drive.scouts.org.mx/s/chHHvGz8bXMid70
+
+Organización Mundial del Movimiento Scout. (s. f.). *Safe from Harm Essential Learnings* [Curso en línea]. OMMS. https://learn.scout.org/resource/sfh-1-safe-from-harm-essential-learnings
+
+Organización Mundial del Movimiento Scout. (s. f.). *Safe from Harm for WOSM Volunteers and Staff* [Curso en línea]. OMMS. https://lms.scout.org/courses/show/214284
 
 ---
 

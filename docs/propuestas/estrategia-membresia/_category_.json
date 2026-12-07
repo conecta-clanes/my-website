@@ -1,7 +1,8 @@
 {
-  "label": "Estrategías",
+  "label": "Estrategias",
   "position": 1,
   "link": {
-    "type": "generated-index"
+    "type": "generated-index",
+    "description": "Estrategias basadas en datos para el crecimiento de la membresía scout en la CDMX"
   }
 }

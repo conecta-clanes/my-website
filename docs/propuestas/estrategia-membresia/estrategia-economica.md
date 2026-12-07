@@ -212,6 +212,12 @@ Estrategia vs Grupos Juveniles cercanos y otro grupos Scout
 
 
 
+## Referencias
+
+Instituto Nacional de Estadística y Geografía. (2020). *Censo de Población y Vivienda 2020*. INEGI. https://www.inegi.org.mx/programas/ccpv/2020/
+
+Instituto Nacional de Estadística y Geografía. (2024). *Censos Económicos 2024*. INEGI. https://www.inegi.org.mx/programas/ce/2024/
+
 #### Autora
 
 - Mtra. en C. de D. para N. Yolanda Castillo

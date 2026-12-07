@@ -266,16 +266,19 @@ Al redactar cada fila del [Plan Personal de Formación](./ppf.md), la columna **
 
 ---
 
-## Fuentes consultadas
+## Referencias
 
-| Documento | Organización | Año |
-|-----------|-------------|-----|
-| [Manual para la Implementación de los Módulos del CIM](https://drive.scouts.org.mx/s/LAstQ2H2QwFZnJz?dir=/&editing=false&openfile=true) | ASMAC — Comisión Nacional de Adultos | 2019 |
-| Manual de Operación Nivel Grupo | ASMAC — Dirección Nacional de Gestión y Desarrollo Institucional | 2018 |
-| [Política Nacional de Adultos en el Movimiento Scout (AMS)](https://drive.scouts.org.mx/s/6eTX5ePamQwRRAb?dir=/&editing=false&openfile=true) | ASMAC — Dirección Nacional de Métodos Educativos | 2024 |
-| Modelo de Gestión de Adultos | ASMAC — Dirección Nacional de Métodos Educativos | 2025 |
-| [Core Competencies Dictionary](https://wosmlzs3-bucket.s3.eu-west-1.amazonaws.com/2023-03/02.1%20Core%20Competencies%20Dictionary-FINAL_0.pdf) | OMMS / WOSM | 2023 |
-| [Manual de Cargos, Perfiles y Funciones por Competencias](https://scout.org.co/biblioteca/dnam/manual-cargos-perfiles-funciones-por-competencias/) | Asociación Scouts de Colombia (ASDE) | — |
+Asociación de Scouts de Colombia. (s. f.). *Manual de Cargos, Perfiles y Funciones por Competencias*. ASDE. https://scout.org.co/biblioteca/dnam/manual-cargos-perfiles-funciones-por-competencias/
+
+Asociación de Scouts de México. (2018). *Manual de Operación Nivel Grupo*. ASMAC.
+
+Asociación de Scouts de México. (2019). *Manual para la Implementación de los Módulos del CIM*. ASMAC. https://drive.scouts.org.mx/s/LAstQ2H2QwFZnJz
+
+Asociación de Scouts de México. (2024). *Política Nacional de Adultos en el Movimiento Scout (AMS)*. ASMAC. https://drive.scouts.org.mx/s/6eTX5ePamQwRRAb
+
+Asociación de Scouts de México. (2025). *Modelo de Gestión de Adultos*. ASMAC.
+
+Organización Mundial del Movimiento Scout. (2023). *Core Competencies Dictionary*. OMMS. https://wosmlzs3-bucket.s3.eu-west-1.amazonaws.com/2023-03/02.1%20Core%20Competencies%20Dictionary-FINAL_0.pdf
 
 ---
 

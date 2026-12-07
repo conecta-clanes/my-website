@@ -1,4 +1,4 @@
-﻿# ✏️ Diagrama 0:  Grupo Scout
+# ✏️ Diagrama 0:  Grupo Scout
 
 ---
 

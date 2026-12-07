@@ -2,6 +2,7 @@
   "label": "Propuestas",
   "position": 3,
   "link": {
-    "type": "generated-index"
+    "type": "generated-index",
+    "description": "Propuestas, estudios e iniciativas del Grupo Scout 007 Azcapotzalco para mejorar la membresía, el programa educativo y la comunidad scout"
   }
 }

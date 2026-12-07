@@ -1,4 +1,4 @@
-﻿# ✏️ Marco Simbólico del Clan de Rovers
+# ✏️ Marco Simbólico del Clan de Rovers
 
 ## Introducción
 
@@ -215,11 +215,13 @@ flowchart LR
     class NO si
     class SI no
 ```
-## Fuentes consultadas
+## Referencias
 
-- [Las Rutas del Rover — ASMAC 2024](https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi?dir=/&editing=false&openfile=true)
-- [Guía de Scouter de Clan de Rovers — ASMAC 2024](https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw?dir=/&editing=false&openfile=true)
-- [Manual del Uniforme 2026 (actualización Junio 2026)](https://drive.scouts.org.mx/s/qWioxWMRs4p3zFt)
+Asociación de Scouts de México. (2024). *Guía de Scouter de Clan de Rovers*. ASMAC. https://drive.scouts.org.mx/s/nPfaxYwRB4Ryiyw
+
+Asociación de Scouts de México. (2024). *Las Rutas Rover 2024*. ASMAC. https://drive.scouts.org.mx/s/qnisYDHz4TNbDpi
+
+Asociación de Scouts de México. (2026). *Manual del Uniforme*. ASMAC. https://drive.scouts.org.mx/s/qWioxWMRs4p3zFt
 
 ---
 #### Autora

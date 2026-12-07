@@ -1,4 +1,4 @@
-﻿# 🧪 Análisis de Riesgos Nivel Grupo
+# 🧪 Análisis de Riesgos Nivel Grupo
 
 
 Éste es un ejercicio de riesgos que hicimos en nuestro grupo que se encuentra en la CDMX en un parque el cuál queremos compartir. Sabemos que no es perfecto y que se puede mejorar, sin embargo es un punto de partida
@@ -277,6 +277,16 @@
 |Identificación de los puntos de reunión                   |
 |Mapa de riesgos                                           |
 |Señales de alarma                                         |
+
+## Referencias
+
+Asociación de Scouts de México. (2024). *Política Nacional Safe from Harm*. ASMAC. https://drive.scouts.org.mx/s/chHHvGz8bXMid70
+
+Organización Mundial del Movimiento Scout. (s. f.). *Safe from Harm Essential Learnings* [Curso en línea]. OMMS. https://learn.scout.org/resource/sfh-1-safe-from-harm-essential-learnings
+
+Organización Mundial del Movimiento Scout. (s. f.). *Safe from Harm for WOSM Volunteers and Staff* [Curso en línea]. OMMS. https://lms.scout.org/courses/show/214284
+
+Organización Mundial del Movimiento Scout. (s. f.). *Safe from Harm Avanzado* [Curso en línea]. OMMS. https://lms.scout.org/courses/show/246857
 
 ## Autora
 
